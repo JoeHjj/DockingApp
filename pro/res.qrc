@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>resources/icons/notifications2.png</file>
+        <file>resources/icons/error.png</file>
+        <file>resources/icons/informations.png</file>
+        <file>resources/icons/question.png</file>
+        <file>resources/icons/warning.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>resources/icons/effacer.png</file>
+    </qresource>
+</RCC>
